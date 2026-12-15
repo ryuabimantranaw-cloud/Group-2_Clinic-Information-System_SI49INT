@@ -31,3 +31,6 @@ Route::middleware('auth')->group(function () {
 Route::get('/api/obat', function () {
     return \App\Models\Drug::all();
 });
+Route::get('/api/dokter', function () {
+    return \App\Models\Dokter::all();
+});
