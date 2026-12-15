@@ -27,3 +27,7 @@ Route::middleware('auth')->group(function () {
     require __DIR__.'/modules/obat.php';
     require __DIR__.'/modules/pasien.php';
 });
+
+Route::get('/api/obat', function () {
+    return \App\Models\Drug::all();
+});
